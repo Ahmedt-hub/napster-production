@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Napster Production — البورتفوليو الرسمي | إنتاج إعلاني وصناعة محتوى</title>
+  <meta name="description" content="Napster Production — استوديو الإنتاج المرئي والإعلاني، تصوير المنتجات والمجوهرات والعطور، ومحتوى السوشيال ميديا في الجزائر." />
+  <link rel="icon" type="image/png" href="logo-icon.png" />
+
+  <!-- Google Fonts matching reference ld-design portfolio -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Aref+Ruqaa:wght@700&family=Bricolage+Grotesque:wght@400;700;800&family=Caveat:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====================================================================
+       FLOATING FROSTED GLASS NAVBAR
+       ==================================================================== -->
+  <header class="nav" aria-label="التنقل الرئيسي">
+    <a href="#hero" class="brand">
+      <span class="brand-tile">
+        <img src="logo-icon.png" alt="Napster Production" />
+      </span>
+      <span>
+        NAPSTER
+        <small class="brand-sub">PRODUCTION</small>
+      </span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#about" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+      <li><a href="#works" data-ar="الأعمال والمعرض" data-en="Portfolio">الأعمال والمعرض</a></li>
+      <li><a href="#services" data-ar="الخدمات والباقات" data-en="Services &amp; Packs">الخدمات والباقات</a></li>
+      <li><a href="#process" data-ar="خطوات العمل" data-en="Process">خطوات العمل</a></li>
+      <li><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button type="button" class="lang-btn" id="langToggle" aria-label="Switch language">EN</button>
+      <a href="#contact" class="nav-cta">
+        <span data-ar="ابدأ مشروعك" data-en="Start a project">ابدأ مشروعك</span>
+        <span class="arw">→</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Fixed Vertical Progress Dot Rail -->
+  <nav class="dots" aria-label="مؤشر الأقسام">
+    <a href="#hero" class="active" aria-label="Hero"></a>
+    <a href="#about" aria-label="About Us"></a>
+    <a href="#works" aria-label="Portfolio"></a>
+    <a href="#services" aria-label="Services"></a>
+    <a href="#process" aria-label="Process"></a>
+    <a href="#contact" aria-label="Contact"></a>
+  </nav>
+
+  <!-- ====================================================================
+       1. COVER / HERO (#hero)
+       ==================================================================== -->
+  <section id="hero" class="sec in">
+    <div class="hero-orb" aria-hidden="true"></div>
+
+    <!-- Twinkling 4-point Sparkle Stars -->
+    <svg class="star-sp" style="top:19%;left:18%;width:24px;height:24px;" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" />
+    </svg>
+    <svg class="star-sp" style="top:23%;right:19%;width:18px;height:18px;animation-delay:1.3s;" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" />
+    </svg>
+
+    <div class="hero-t rv" style="--d:0">
+      <div class="hmark">
+        <img src="logo-icon.png" alt="Napster Mark" />
+      </div>
+      <span class="hkick" data-ar="البورتفوليو الرسمي • Portfolio" data-en="Official Studio Portfolio">البورتفوليو الرسمي • Portfolio</span>
+      <h1 class="hname">NAPSTER</h1>
+      <div class="hsub-brand">PRODUCTION</div>
+
+      <!-- Animated Timeline Keyframe Line -->
+      <div class="hline" aria-hidden="true">
+        <span class="hdiamond" style="left:26%"></span>
+        <span class="hdiamond" style="left:50%"></span>
+        <span class="hdiamond" style="left:74%"></span>
+        <span class="hdot"></span>
+      </div>
+    </div>
+
+    <!-- Full-Bleed 3D 9:16 Coverflow Strip -->
+    <div class="band rv" style="--d:1">
+      <div class="strip-wrap">
+        <button type="button" class="cf-nav cf-prev" id="cfPrev" aria-label="السابق">‹</button>
+        <div class="strip" id="coverflowStrip">
+          <!-- Populated dynamically by script.js from featured items -->
+        </div>
+        <button type="button" class="cf-nav cf-next" id="cfNext" aria-label="التالي">›</button>
+      </div>
+    </div>
+
+    <div class="hero-b rv" style="--d:2">
+      <div class="hmeta">
+        <span>Napster Production</span>
+        <span class="sl">/</span>
+        <span data-ar="قسم الإنتاج التابع لـ @napster.ds" data-en="Production Arm of @napster.ds">قسم الإنتاج التابع لـ @napster.ds</span>
+        <span class="sl">/</span>
+        <span>2026</span>
+      </div>
+      <p class="hrole" data-ar="إنتاج فيديوهات إعلانية • تصوير المجوهرات والعطور والمنتجات • صناعة محتوى يبيع" data-en="Commercial Video Production • Luxury Product &amp; Brand Photography • Creative Content">
+        إنتاج فيديوهات إعلانية • تصوير المجوهرات والعطور والمنتجات • صناعة محتوى يبيع
+      </p>
+      <div class="hbtns">
+        <a href="#works" class="btn-pri" data-ar="تصفّح أعمالنا" data-en="Explore our work">تصفّح أعمالنا</a>
+        <a href="#contact" class="btn-sec" data-ar="تواصل معنا" data-en="Get in touch">تواصل معنا</a>
+      </div>
+    </div>
+
+    <!-- Torn Paper Silhouette Transition -->
+    <div class="torn" aria-hidden="true">
+      <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+        <path fill="#E4E4E9" d="M0,48 L0,22 L34,30 L68,14 L108,28 L148,16 L190,32 L232,12 L276,27 L318,18 L364,33 L410,15 L456,28 L504,13 L548,29 L594,17 L640,31 L688,14 L736,28 L782,16 L830,32 L878,13 L924,27 L972,17 L1020,31 L1068,14 L1116,29 L1164,15 L1212,30 L1260,13 L1308,28 L1354,16 L1400,29 L1440,18 L1440,48 Z" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       2. ABOUT US (#about)
+       ==================================================================== -->
+  <section id="about" class="sec">
+    <div class="wrap about-grid">
+      <div class="pt-wrap rv" style="--d:0">
+        <div class="pt-ring">
+          <div class="pt-inner">
+            <img src="logo-full-white.png" alt="Napster Production Official Logo" />
+          </div>
+        </div>
+      </div>
+
+      <div class="about-copy rv" style="--d:1">
+        <div class="hello">
+          <span data-ar="من نحن ورؤيتنا" data-en="About Napster">من نحن ورؤيتنا</span>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" />
+          </svg>
+        </div>
+
+        <p class="about-lead" data-html="true"
+           data-ar="<strong>Napster Production</strong> هو استوديو إنتاج مرئي وإعلاني متخصص في تحويل المنتجات والمشاريع إلى محتوى مصوّر يخطف الانتباه في أول 3 ثواني ويحقق <strong>مبيعات حقيقية</strong>. رؤيتنا هي أن نكون الشريك الإبداعي الأول للعلامات التجارية والمتاجر الإلكترونية في الجزائر، بالتكامل المباشر مع وكالة <strong>Napster Digital Services</strong>."
+           data-en="<strong>Napster Production</strong> is a commercial production &amp; creative studio crafting high-converting video ads, luxury product photography, and social content built to drive <strong>real sales</strong>. Our vision is to empower Algerian brands and e-commerce stores nationwide alongside <strong>Napster Digital Services</strong>.">
+          <strong>Napster Production</strong> هو استوديو إنتاج مرئي وإعلاني متخصص في تحويل المنتجات والمشاريع إلى محتوى مصوّر يخطف الانتباه في أول 3 ثواني ويحقق <strong>مبيعات حقيقية</strong>. رؤيتنا هي أن نكون الشريك الإبداعي الأول للعلامات التجارية والمتاجر الإلكترونية في الجزائر، بالتكامل المباشر مع وكالة <strong>Napster Digital Services</strong>.
+        </p>
+
+        <div class="chips">
+          <span class="chip red" data-ar="فيديوهات إعلانية تبيع" data-en="Performance Video Ads">فيديوهات إعلانية تبيع</span>
+          <span class="chip" data-ar="تصوير المجوهرات والعطور" data-en="Jewelry &amp; Perfume Shoots">تصوير المجوهرات والعطور</span>
+          <span class="chip" data-ar="محتوى السوشيال ميديا" data-en="Creative Social Content">محتوى السوشيال ميديا</span>
+        </div>
+
+        <div class="stats">
+          <div class="stat-box">
+            <div class="stat-num">58</div>
+            <div class="stat-lbl" data-ar="ولاية تغطية حضوري وعن بُعد" data-en="Wilayas Covered Nationwide">ولاية تغطية حضوري وعن بُعد</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">4K</div>
+            <div class="stat-lbl" data-ar="جودة سينمائية وإضاءة استوديو" data-en="Cinema &amp; Studio Lighting">جودة سينمائية وإضاءة استوديو</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">360°</div>
+            <div class="stat-lbl" data-ar="إنتاج متكامل + سبونسور" data-en="Production + Media Buying">إنتاج متكامل + سبونسور</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tilted 35mm Cinema Filmstrip Transition -->
+    <div class="edge-film" aria-hidden="true">
+      <div class="film-holes"></div>
+      <div class="film-holes"></div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       3–6. PORTFOLIO SHOWCASE HUB (#works)
+       Covers:
+       - 3. Photography (أفضل الصور واللقطات)
+       - 4. Commercial Production (أفضل الفيديوهات الإعلانية)
+       - 5. Product Photography (المجوهرات والعطور والمنتجات)
+       - 6. Creative Content (تصاميم ومحتوى السوشيال ميديا)
+       ==================================================================== -->
+  <section id="works" class="sec">
+    <div class="wrap">
+      <!-- AE/Figma 4-Corner Anchor Header -->
+      <div class="hbar cn rv" style="--d:0">
+        <i></i><i></i><i></i><i></i>
+        <h2 data-html="true"
+            data-ar="معرض <em>أعمالنا</em> وأقسام الإنتاج"
+            data-en="Selected <em>Works</em> &amp; Specialties">
+          معرض <em>أعمالنا</em> وأقسام الإنتاج
+        </h2>
+        <span class="hbar-tag">PORTFOLIO / 2026</span>
+      </div>
+
+      <!-- 4 Requested Portfolio Pillars Quick-Select Cards -->
+      <div class="pillars-bar rv" style="--d:1">
+        <button type="button" class="pillar-chip" data-filter-jump="photography">
+          <span class="pillar-num">01 / PHOTOGRAPHY</span>
+          <span class="pillar-name" data-ar="التصوير الفوتوغرافي" data-en="Brand Photography">التصوير الفوتوغرافي</span>
+          <span class="pillar-sub" data-ar="أفضل الصور وجلسات المشاريع" data-en="Editorial, Shops &amp; Lifestyle">أفضل الصور وجلسات المشاريع</span>
+        </button>
+
+        <button type="button" class="pillar-chip" data-filter-jump="commercial">
+          <span class="pillar-num">02 / COMMERCIAL PRODUCTION</span>
+          <span class="pillar-name" data-ar="الفيديوهات الإعلانية" data-en="Commercial Production">الفيديوهات الإعلانية</span>
+          <span class="pillar-sub" data-ar="إعلانات Reels &amp; UGC عالية التحويل" data-en="High-Converting Video Ads &amp; Reels">إعلانات Reels &amp; UGC عالية التحويل</span>
+        </button>
+
+        <button type="button" class="pillar-chip" data-filter-jump="product">
+          <span class="pillar-num">03 / PRODUCT PHOTOGRAPHY</span>
+          <span class="pillar-name" data-ar="المجوهرات والعطور والمنتجات" data-en="Product Photography">المجوهرات والعطور والمنتجات</span>
+          <span class="pillar-sub" data-ar="ماكرو المجوهرات، العطور والـ E-com" data-en="Jewelry, Perfumes &amp; E-Commerce">ماكرو المجوهرات، العطور والـ E-com</span>
+        </button>
+
+        <button type="button" class="pillar-chip" data-filter-jump="creative">
+          <span class="pillar-num">04 / CREATIVE CONTENT</span>
+          <span class="pillar-name" data-ar="تصاميم السوشيال ميديا" data-en="Creative Content">تصاميم السوشيال ميديا</span>
+          <span class="pillar-sub" data-ar="كرياتيف إعلاني، كاروسيل وهويات" data-en="Ad Creatives, Carousels &amp; Grids">كرياتيف إعلاني، كاروسيل وهويات</span>
+        </button>
+      </div>
+
+      <!-- Filter Tabs & Horizontal Scroll Controls -->
+      <div class="works-toolbar rv" style="--d:2">
+        <div class="tabs" role="tablist" aria-label="تصنيف الأعمال">
+          <button type="button" class="tab-btn" data-filter="all" aria-pressed="true" data-ar="الكل" data-en="All Works">الكل</button>
+          <button type="button" class="tab-btn" data-filter="commercial" aria-pressed="false" data-ar="الفيديوهات الإعلانية" data-en="Commercial Video">الفيديوهات الإعلانية</button>
+          <button type="button" class="tab-btn" data-filter="photography" aria-pressed="false" data-ar="التصوير الفوتوغرافي" data-en="Photography">التصوير الفوتوغرافي</button>
+          <button type="button" class="tab-btn" data-filter="product" aria-pressed="false" data-ar="المجوهرات والعطور والمنتجات" data-en="Product Photography">المجوهرات والعطور والمنتجات</button>
+          <button type="button" class="tab-btn" data-filter="creative" aria-pressed="false" data-ar="محتوى السوشيال ميديا" data-en="Creative Content">محتوى السوشيال ميديا</button>
+        </div>
+
+        <div class="rail-arrows">
+          <button type="button" id="railPrev" aria-label="تمرير لليسار">‹</button>
+          <button type="button" id="railNext" aria-label="تمرير لليمين">›</button>
+        </div>
+      </div>
+
+      <!-- Horizontal Snap Cards Rail (rendered by script.js) -->
+      <div class="rail rv" id="worksRail" style="--d:3"></div>
+    </div>
+
+    <!-- Video Editor NLE Timeline Ruler Transition -->
+    <div class="edge-ruler" aria-hidden="true">
+      <div class="ruler-ticks"></div>
+      <div class="ruler-times">
+        <span>00:00</span>
+        <span>00:04</span>
+        <span>00:08</span>
+        <span>00:12</span>
+        <span>00:16</span>
+        <span>00:20</span>
+        <span>00:24</span>
+      </div>
+      <div class="playhead">
+        <span class="playhead-tag">00:00:29:06</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       7. OUR SERVICES & PACKAGES (#services)
+       ==================================================================== -->
+  <section id="services" class="sec">
+    <div class="srv-blob b1" aria-hidden="true"></div>
+    <div class="srv-blob b2" aria-hidden="true"></div>
+
+    <div class="wrap">
+      <div class="srv-top">
+        <!-- Left/Start Column: Pen-Tool Headline + 4 Service Pillars -->
+        <div class="rv" style="--d:0">
+          <span class="lab" data-ar="خدماتنا والباقات" data-en="Our Services &amp; Packs">خدماتنا والباقات</span>
+
+          <div>
+            <div class="pen-frame">
+              <span class="pen-dot d1"></span><span class="pen-dot d2"></span>
+              <span class="pen-dot d3"></span><span class="pen-dot d4"></span>
+              <h2 data-ar="ماذا نقدّم لمشروعك؟" data-en="What We Produce">ماذا نقدّم لمشروعك؟</h2>
+              <div class="pen-sub" data-ar="تصوير · إنتاج إعلاني · منتجات · كرياتيف" data-en="Commercial · Product · Photo · Creative">تصوير · إنتاج إعلاني · منتجات · كرياتيف</div>
+
+              <!-- Floating Vector Cursor SVG -->
+              <svg class="pen-cursor" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <path d="M4 3L23 12.5L14 15.5L10.5 24.5L4 3Z" fill="#E50914" stroke="#FFFFFF" stroke-width="2" />
+              </svg>
+            </div>
+          </div>
+
+          <p class="srv-desc" data-ar="نجمع بين معدات الاستوديو الاحترافية، المونتاج السينمائي على Premiere Pro و After Effects، وفهم خوارزميات الإعلانات الممولة." data-en="Combining studio-grade lighting &amp; cinema rigs, dynamic Premiere Pro &amp; After Effects editing, and performance ad strategy.">
+            نجمع بين معدات الاستوديو الاحترافية، المونتاج السينمائي على Premiere Pro و After Effects، وفهم خوارزميات الإعلانات الممولة.
+          </p>
+
+          <div class="sg">
+            <div class="s-card">
+              <span class="s-idx">01</span>
+              <h3 data-ar="الإنتاج الإعلاني (Reels &amp; Ads)" data-en="Commercial Production">الإنتاج الإعلاني (Reels &amp; Ads)</h3>
+              <p data-ar="كتابة سيناريو بيعي و Hooks تخطف الانتباه مع تصوير ومونتاج ديناميكي." data-en="Sales scripting, scroll-stopping hooks, cinema filming &amp; dynamic editing.">كتابة سيناريو بيعي و Hooks تخطف الانتباه مع تصوير ومونتاج ديناميكي.</p>
+            </div>
+
+            <div class="s-card">
+              <span class="s-idx">02</span>
+              <h3 data-ar="التصوير الفوتوغرافي الاحترافي" data-en="Brand Photography">التصوير الفوتوغرافي الاحترافي</h3>
+              <p data-ar="جلسات تصوير للمحلات، العيادات، المطاعم، والهويات التجارية بأعلى دقة." data-en="High-impact editorial photography for spaces, clinics, cafés &amp; brands.">جلسات تصوير للمحلات، العيادات، المطاعم، والهويات التجارية بأعلى دقة.</p>
+            </div>
+
+            <div class="s-card">
+              <span class="s-idx">03</span>
+              <h3 data-ar="تصوير المجوهرات والعطور والمنتجات" data-en="Product Photography">تصوير المجوهرات والعطور والمنتجات</h3>
+              <p data-ar="إضاءة استوديو وماكرو يبرز بريق المجوهرات، فخامة العطور، ومنتجات الـ E-com." data-en="Macro studio lighting for luxury jewelry, perfumes &amp; e-commerce products.">إضاءة استوديو وماكرو يبرز بريق المجوهرات، فخامة العطور، ومنتجات الـ E-com.</p>
+            </div>
+
+            <div class="s-card">
+              <span class="s-idx">04</span>
+              <h3 data-ar="تصاميم ومحتوى السوشيال ميديا" data-en="Creative Content">تصاميم ومحتوى السوشيال ميديا</h3>
+              <p data-ar="تصاميم إعلانية، كاروسيل تفاعلي، وهوية متناسقة لحسابات إنستغرام وفايسبوك." data-en="High-contrast ad creatives, educational carousels &amp; cohesive social grids.">تصاميم إعلانية، كاروسيل تفاعلي، وهوية متناسقة لحسابات إنستغرام وفايسبوك.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right/End Column: 3D-Tilted NLE Editing Laptop Mockup -->
+        <div class="lapw rv" style="--d:1">
+          <div class="app-badge app-1" title="Premiere Pro">Pr</div>
+          <div class="app-badge app-2" title="After Effects">Ae</div>
+          <div class="app-badge app-3" title="4K Cinema Studio">4K✦</div>
+
+          <div class="lap">
+            <div class="nle-top">
+              <div class="nle-dots"><span></span><span></span><span></span></div>
+              <span>NAPSTER — Commercial_Ad.proj</span>
+            </div>
+            <div class="nle-screen">
+              <span class="nle-rec">● REC 4K</span>
+              <img src="logo-icon.png" alt="Napster Monitor" />
+              <span class="nle-tc">00:00:14:22</span>
+            </div>
+            <div class="nle-tracks">
+              <div class="trk t1"></div>
+              <div class="trk t2"></div>
+              <div class="trk t3"></div>
+              <div class="trk t4"></div>
+              <div class="nle-head"></div>
+            </div>
+          </div>
+
+          <div class="glass-pill" data-ar="✦ 4 أقسام إنتاجية" data-en="✦ 4 Studio Specialties">✦ 4 أقسام إنتاجية</div>
+        </div>
+      </div>
+
+      <!-- 3 Tiered Packages (Starter / Pro / Growth 360) -->
+      <div class="packs-grid rv" style="--d:2">
+        <div class="pack-card">
+          <div>
+            <div class="pack-name">PACK STARTER</div>
+            <div class="pack-tag" data-ar="تصوير بالهاتف / UGC للمتاجر" data-en="Smartphone / UGC E-Com Pack">تصوير بالهاتف / UGC للمتاجر</div>
+            <ul class="pack-list">
+              <li data-ar="كتابة سيناريو بيعي و Hooks قوية" data-en="Sales script &amp; scroll-stopping hooks">كتابة سيناريو بيعي و Hooks قوية</li>
+              <li data-ar="تصوير احترافي بالهاتف + إضاءة ومايك" data-en="Pro smartphone shoot + studio light &amp; mic">تصوير احترافي بالهاتف + إضاءة ومايك</li>
+              <li data-ar="مونتاج ديناميكي لـ 3 إلى 4 فيديوهات Reels" data-en="Dynamic editing for 3–4 vertical Reels">مونتاج ديناميكي لـ 3 إلى 4 فيديوهات Reels</li>
+              <li data-ar="متاح عن بُعد عبر التوصيل لـ 58 ولاية" data-en="Remote product shipping across 58 wilayas">متاح عن بُعد عبر التوصيل لـ 58 ولاية</li>
+            </ul>
+          </div>
+          <a href="#" class="pack-cta wa-pack" data-pack="Pack Starter" data-ar="اطلب باقة Starter" data-en="Order Starter Pack">اطلب باقة Starter</a>
+        </div>
+
+        <div class="pack-card featured">
+          <span class="pack-pop" data-ar="الأكثر طلباً ★" data-en="Most Popular ★">الأكثر طلباً ★</span>
+          <div>
+            <div class="pack-name">PACK PRO</div>
+            <div class="pack-tag" data-ar="تصوير بالكاميرا / إعلاني متكامل" data-en="Cinema Camera &amp; Product Pack">تصوير بالكاميرا / إعلاني متكامل</div>
+            <ul class="pack-list">
+              <li data-ar="جلسة تخطيط وسيناريوهات إعلانية مخصّصة" data-en="Creative planning &amp; custom ad scripts">جلسة تخطيط وسيناريوهات إعلانية مخصّصة</li>
+              <li data-ar="تصوير بكاميرا احترافية وإضاءة استوديو" data-en="Cinema camera rig &amp; full studio lighting">تصوير بكاميرا احترافية وإضاءة استوديو</li>
+              <li data-ar="4 إلى 6 فيديوهات + نسختا Hook للاختبار" data-en="4–6 commercial videos + 2 A/B hook variants">4 إلى 6 فيديوهات + نسختا Hook للاختبار</li>
+              <li data-ar="+ 10 صور فوتوغرافية احترافية للمنتج هدية" data-en="+ 10 studio product photographs included">+ 10 صور فوتوغرافية احترافية للمنتج هدية</li>
+            </ul>
+          </div>
+          <a href="#" class="pack-cta wa-pack" data-pack="Pack Pro" data-ar="اطلب باقة Pro" data-en="Order Pro Pack">اطلب باقة Pro</a>
+        </div>
+
+        <div class="pack-card">
+          <div>
+            <div class="pack-name">PACK GROWTH 360°</div>
+            <div class="pack-tag" data-ar="إنتاج شهري + إطلاق السبونسور" data-en="Monthly Production + Meta/TikTok Ads">إنتاج شهري + إطلاق السبونسور</div>
+            <ul class="pack-list">
+              <li data-ar="إنتاج 4 إلى 8 فيديوهات وتصاميم شهرياً" data-en="4–8 monthly commercial Reels &amp; creatives">إنتاج 4 إلى 8 فيديوهات وتصاميم شهرياً</li>
+              <li data-ar="إطلاق وإدارة الحملات الممولة مع @napster.ds" data-en="Full ad campaign management via @napster.ds">إطلاق وإدارة الحملات الممولة مع @napster.ds</li>
+              <li data-ar="تحسين يومي وتقارير أداء ومبيعات أسبوعية" data-en="Daily optimization &amp; weekly performance reports">تحسين يومي وتقارير أداء ومبيعات أسبوعية</li>
+              <li data-ar="تطوير زوايا تصوير جديدة حسب أرقام الإعلانات" data-en="Data-driven creative iteration every month">تطوير زوايا تصوير جديدة حسب أرقام الإعلانات</li>
+            </ul>
+          </div>
+          <a href="#" class="pack-cta wa-pack" data-pack="Pack Growth 360" data-ar="اطلب باقة 360°" data-en="Order Growth 360°">اطلب باقة 360°</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Animated Dual Sine Wave Transition -->
+    <div class="edge-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path fill="rgba(229,9,20,0.32)" d="M0,32 C240,76 480,0 720,38 C960,76 1200,8 1440,36 L1440,80 L0,80 Z" />
+        <path fill="#090A10" d="M0,48 C280,10 520,82 780,44 C1040,6 1260,70 1440,42 L1440,80 L0,80 Z" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       PROCESS STORYBOARD (#process)
+       ==================================================================== -->
+  <section id="process" class="sec">
+    <div class="wrap">
+      <div class="ph2 rv" style="--d:0">
+        <span class="hkick" data-ar="كيف نشتغل معك؟" data-en="How We Work">كيف نشتغل معك؟</span>
+        <h2 data-html="true"
+            data-ar="من الفكرة إلى <span>فيديو جاهز للبيع</span>"
+            data-en="From Concept to <span>High-Converting Delivery</span>">
+          من الفكرة إلى <span>فيديو جاهز للبيع</span>
+        </h2>
+      </div>
+
+      <div class="board-wrap rv" style="--d:1">
+        <svg class="board-wire" viewBox="0 0 1100 90" fill="none" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M20,45 C220,5 350,85 550,45 C750,5 880,85 1080,45" stroke="#FFB4BC" stroke-width="2" stroke-dasharray="8 8" opacity="0.5" />
+        </svg>
+
+        <div class="board">
+          <div class="pc c1">
+            <span class="pin"></span>
+            <div class="pc-in">
+              <div class="pc-num">01</div>
+              <h3 data-ar="دراسة المنتج والـ Hook" data-en="Strategy &amp; Hook">دراسة المنتج والـ Hook</h3>
+              <p data-ar="نحلّل جمهورك ونكتب سيناريو بيعي يركز على أقوى زاوية تقنع العميل في أول 3 ثواني." data-en="We analyze your audience and write scroll-stopping hooks tailored to convert.">نحلّل جمهورك ونكتب سيناريو بيعي يركز على أقوى زاوية تقنع العميل في أول 3 ثواني.</p>
+            </div>
+          </div>
+
+          <div class="pc c2">
+            <span class="pin"></span>
+            <div class="pc-in">
+              <div class="pc-num">02</div>
+              <h3 data-ar="التصوير والإضاءة" data-en="Studio &amp; On-Site Shoot">التصوير والإضاءة</h3>
+              <p data-ar="نصوّر منتجك في الاستوديو (عبر التوصيل من أي ولاية) أو ميدانياً في مقر مشروعك." data-en="Filmed in our studio (via nationwide shipping) or on-location at your business.">نصوّر منتجك في الاستوديو (عبر التوصيل من أي ولاية) أو ميدانياً في مقر مشروعك.</p>
+            </div>
+          </div>
+
+          <div class="pc c3">
+            <span class="pin"></span>
+            <div class="pc-in">
+              <div class="pc-num">03</div>
+              <h3 data-ar="المونتاج والتلوين" data-en="Edit, SFX &amp; Color">المونتاج والتلوين</h3>
+              <p data-ar="مونتاج ديناميكي سريع، هندسة صوتية، كتابة واضحة، ومعالجة لونية ترفع قيمة البراند." data-en="Dynamic cuts, sound design, kinetic captions, and rich cinema color grading.">مونتاج ديناميكي سريع، هندسة صوتية، كتابة واضحة، ومعالجة لونية ترفع قيمة البراند.</p>
+            </div>
+          </div>
+
+          <div class="pc c4">
+            <span class="pin"></span>
+            <div class="pc-in">
+              <div class="pc-num">04</div>
+              <h3 data-ar="التسليم والسبونسور" data-en="Deliver &amp; Scale">التسليم والسبونسور</h3>
+              <p data-ar="تستلم ملفاتك بأعلى جودة جاهزة للنشر، أو نطلق حملتك الممولة مباشرة مع @napster.ds." data-en="Receive ad-ready masters or launch your paid ad campaigns directly with @napster.ds.">تستلم ملفاتك بأعلى جودة جاهزة للنشر، أو نطلق حملتك الممولة مباشرة مع @napster.ds.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="sig rv" style="--d:2" data-ar="✦ محتوى يتجاوز مجرّد المشاهدة... ويصنع فارقاً في مبيعاتك." data-en="✦ Content that goes beyond views and drives measurable sales.">
+        ✦ محتوى يتجاوز مجرّد المشاهدة... ويصنع فارقاً في مبيعاتك.
+      </p>
+    </div>
+
+    <!-- V-Flap Brand Seal Transition -->
+    <div class="edge-flap" aria-hidden="true">
+      <div class="flap-v"></div>
+      <div class="flap-seal">
+        <img src="logo-icon.png" alt="" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       8. CONTACT & FOOTER (#contact)
+       ==================================================================== -->
+  <section id="contact" class="sec">
+    <div class="wrap contact-grid">
+      <!-- Editorial Headline Column -->
+      <div class="rv" style="--d:0">
+        <span class="lab" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</span>
+
+        <h2 class="c-hl">
+          <span data-ar="جاهز لنصنع" data-en="Ready to shoot">جاهز لنصنع</span><br />
+          <span class="selx">
+            <span data-ar="إعلانك القادم" data-en="your next ad">إعلانك القادم</span>
+            <span class="bub" data-ar="(خطوة ذكية!)" data-en="(smart move!)">(خطوة ذكية!)</span>
+          </span><br />
+          <span data-ar="ونضاعف " data-en="and scale ">ونضاعف </span>
+          <span class="scrib-word">
+            <span data-ar="مبيعاتك؟" data-en="your sales?">مبيعاتك؟</span>
+            <svg class="scrib-svg" viewBox="0 0 240 84" fill="none" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M16,46 C22,16 215,8 224,40 C232,70 30,78 14,44 C6,22 198,14 218,46" stroke="#E50914" stroke-width="3" stroke-linecap="round" />
+            </svg>
+          </span>
+        </h2>
+
+        <div class="hand-note">
+          <svg width="38" height="26" viewBox="0 0 44 30" fill="none" aria-hidden="true">
+            <path d="M2 24 C16 24, 28 18, 40 6 M40 6 L30 6 M40 6 L39 16" stroke="#E50914" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span data-ar="أرسل كلمة «باقة» ولنبدأ اليوم!" data-en="say hi, let's start filming!">أرسل كلمة «باقة» ولنبدأ اليوم!</span>
+        </div>
+      </div>
+
+      <!-- Direct Action & Social Cards Column -->
+      <div class="c-actions rv" style="--d:1">
+        <a href="#" id="mainWaBtn" class="cta-glossy" target="_blank" rel="noopener">
+          <span data-ar="احجز جلسة التصوير عبر واتساب" data-en="Book your shoot on WhatsApp">احجز جلسة التصوير عبر واتساب</span>
+          <span class="cta-circle"><span class="arw">→</span></span>
+        </a>
+
+        <div class="b2w">
+          <a href="mailto:contact@napsterproduction.com" id="emailBtn" class="b2">
+            <span>✉</span>
+            <span id="emailText">contact@napsterproduction.com</span>
+          </a>
+        </div>
+
+        <div class="c-div" data-ar="أو تابع أعمالنا وتواصل معنا عبر" data-en="or connect with us on">أو تابع أعمالنا وتواصل معنا عبر</div>
+
+        <div class="sgrid">
+          <a href="https://www.instagram.com/napster.ds/" id="igProdLink" target="_blank" rel="noopener" class="sc">
+            <span class="sc-ico">IG</span>
+            <span class="sc-txt">
+              <strong data-ar="إنستغرام الإنتاج" data-en="Production IG">إنستغرام الإنتاج</strong>
+              <span>@napster.production</span>
+            </span>
+            <span class="arw">↗</span>
+          </a>
+
+          <a href="https://www.instagram.com/napster.ds/" target="_blank" rel="noopener" class="sc">
+            <span class="sc-ico">ND</span>
+            <span class="sc-txt">
+              <strong data-ar="الوكالة التسويقية" data-en="Marketing Agency">الوكالة التسويقية</strong>
+              <span>@napster.ds</span>
+            </span>
+            <span class="arw">↗</span>
+          </a>
+
+          <a href="#" id="wideWaCard" target="_blank" rel="noopener" class="sc wide">
+            <span class="sc-ico">WA</span>
+            <span class="sc-txt">
+              <strong data-ar="واتساب مباشر • خدمة الـ 58 ولاية (حضوري وعن بُعد)" data-en="WhatsApp Direct • All 58 Wilayas Covered">واتساب مباشر • خدمة الـ 58 ولاية (حضوري وعن بُعد)</strong>
+              <span id="waPhoneDisplay">+213 XX XX XX XX — أرسل منتجك عبر التوصيل ونصوّره في الاستوديو</span>
+            </span>
+            <span class="arw">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bt2">
+      <span>© 2026 NAPSTER PRODUCTION / ALL RIGHTS RESERVED</span>
+      <span>@napster.production • @napster.ds</span>
+      <a href="#hero" class="to-top" aria-label="العودة للأعلى">&gt;&gt;</a>
+    </footer>
+  </section>
+
+  <!-- ====================================================================
+       LIGHTBOX MODAL FOR PORTFOLIO ITEMS
+       ==================================================================== -->
+  <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <button type="button" class="lb-close" id="lbClose" aria-label="إغلاق">×</button>
+    <div class="lb-inner">
+      <div class="lb-media" id="lbMediaWrap">
+        <img id="lbImg" src="" alt="" />
+      </div>
+      <div class="lb-info">
+        <span class="lb-cat" id="lbCat"></span>
+        <h3 class="lb-title" id="lbTitle"></h3>
+        <p class="lb-desc" id="lbDesc"></p>
+        <a href="#" id="lbWaCta" target="_blank" rel="noopener" class="btn-pri">
+          <span data-ar="اطلب عملاً مشابهاً لمشروعك" data-en="Request a similar shoot">اطلب عملاً مشابهاً لمشروعك</span>
+          <span class="arw">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

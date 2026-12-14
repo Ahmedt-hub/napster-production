@@ -1,2 +1,16 @@
-# napster-production
-Napster Production — Official Commercial Video, Photography &amp; Creative Studio Portfolio
+# Napster Production — Official Portfolio 🎬
+
+استوديو الإنتاج المرئي والإعلاني وصناعة المحتوى في الجزائر — قسم الإنتاج التابع لـ **Napster Digital Services (`@napster.ds`)**.
+
+## الأقسام المتضمنة
+1. **الغلاف (`#hero`):** شعار Napster Production + شريط عرض ثلاثي الأبعاد للريلز وأبرز الأعمال.
+2. **من نحن (`#about`):** تعريف بالمؤسسة ورؤيتها وتغطية الـ 58 ولاية.
+3. **التصوير الفوتوغرافي (`Photography`):** معرض الصور الفوتوغرافية وجلسات المشاريع.
+4. **الإنتاج الإعلاني (`Commercial Production`):** الفيديوهات الإعلانية والـ Reels والـ UGC.
+5. **تصوير المنتجات (`Product Photography`):** المجوهرات، الساعات، العطور، ومنتجات الـ E-commerce.
+6. **المحتوى الإبداعي (`Creative Content`):** تصاميم ومحتوى السوشيال ميديا.
+7. **الخدمات والباقات (`#services`):** الخدمات الأربعة + باقات `Starter` و `Pro` و `Growth 360°`.
+8. **خطوات العمل والتواصل (`#process` & `#contact`):** حجز مباشر عبر واتساب، البريد، وإنستغرام، مع تبديل فوري بين العربية (`RTL`) والإنجليزية (`LTR`).
+
+## تعديل رقم الهاتف والأعمال
+افتح ملف `script.js` وعدّل كائن `SITE_CONFIG` في أعلى الملف لوضع رقم واتساب والبريد الإلكتروني الحقيقيين، أو أضف أعمالك الجديدة داخل مصفوفة `PORTFOLIO_ITEMS`.
